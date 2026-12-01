@@ -1,0 +1,4 @@
+build/
+stock-firmware/
+.DS_Store
+__pycache__/
